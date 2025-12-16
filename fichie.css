@@ -1,0 +1,89 @@
+p { color: rgb(0, 0, 255); }
+
+/* body {
+  background-color: rgb(213, 113, 150);
+} */
+
+h1 {
+  color: rgb(255, 0, 17);
+  margin-left: 20px;
+}
+body {
+  color: rgb(0, 0, 0);
+}
+
+h1 {
+  color: rgb(255, 0, 0);
+}
+
+h2 {
+  color: rgb(0, 0, 0);
+}
+table, th, td {
+  border: 1px solid;
+}
+table {
+  width: 70%;
+}
+
+th {
+  height: 70px;
+}
+
+/* ici on change le background du body*/
+body{
+  background-image: url("image/télécharger.webp");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border: 20px dotted rgb(0, 0, 0);
+}
+
+#h1_personalise{
+  color:rgb(255, 0, 0) ;
+}
+
+.h1_personalise{
+  color: rgb(255, 0, 0);
+}
+body{
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+}
+
+.p1 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.p2 {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.p3 {
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+  font-size: 100px;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+#panel {
+  display: flex;
+}

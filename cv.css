@@ -1,0 +1,33 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    position: relative;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    box-shadow: 0 35px 55px rgba(0,0,0.1);
+}
+.container .left-side{
+    position: relative;
+    background-color: brown;
+}
+.container .right-side{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    padding: 40%;
+}
+
+img{
+    border-radius: 100%`;
+}

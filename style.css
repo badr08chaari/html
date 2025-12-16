@@ -1,0 +1,18 @@
+.element1{
+    background-color: blue;
+}
+.element2{
+    background-color: rgb(255, 0, 0);
+}
+.element3{
+    background-color: green;
+}
+#conteneur {
+    display: flex;
+    flex-direction: row
+}
+#conteneur {
+    display: flex;
+    justify-content: space-around;
+}
+
